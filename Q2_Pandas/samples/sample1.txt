@@ -1,0 +1,16 @@
+INPUT:
+5
+Rahul 85 90
+Aman 70 80
+Priya 55 90
+Karan 90 70
+Neha 70 85
+
+OUTPUT:
+Eligible Students:
+ Name  Marks  Attendance
+ Rahul     85        90.0
+ Neha      70        85.0
+ Aman      70        80.0
+
+Total Eligible: 3

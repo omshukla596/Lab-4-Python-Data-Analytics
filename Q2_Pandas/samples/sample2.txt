@@ -1,0 +1,9 @@
+INPUT:
+3
+Rahul 45 90
+Aman 55 80
+Priya 59 95
+
+OUTPUT:
+No Eligible Students
+Total Eligible: 0
