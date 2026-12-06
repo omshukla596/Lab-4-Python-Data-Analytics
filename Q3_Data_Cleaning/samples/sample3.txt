@@ -1,0 +1,15 @@
+INPUT:
+6
+Dairy 20
+Dairy NA
+Grain 40
+Grain 60
+Fruit NA
+Fruit 30
+
+OUTPUT:
+Missing Values Filled: 2
+Category Averages:
+Dairy: 20.00
+Fruit: 30.00
+Grain: 50.00

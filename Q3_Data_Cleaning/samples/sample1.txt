@@ -1,0 +1,14 @@
+INPUT:
+6
+Fruit 10
+Fruit NA
+Fruit 20
+Vegetable 30
+Vegetable NA
+Vegetable 50
+
+OUTPUT:
+Missing Values Filled: 2
+Category Averages:
+Fruit: 15.00
+Vegetable: 40.00
