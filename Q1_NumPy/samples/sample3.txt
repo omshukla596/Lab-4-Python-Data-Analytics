@@ -1,0 +1,10 @@
+INPUT:
+4
+2 4 6 8
+
+OUTPUT:
+Maximum: 8
+Minimum: 2
+Mean: 5.00
+Elements at odd indices: [4 8]
+Array after adding 5: [ 7  9 11 13]

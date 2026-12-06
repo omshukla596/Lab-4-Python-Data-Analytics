@@ -1,0 +1,10 @@
+INPUT:
+5
+-10 -5 0 5 10
+
+OUTPUT:
+Maximum: 10
+Minimum: -10
+Mean: 0.00
+Elements at odd indices: [-5  5]
+Array after adding 5: [-5  0  5 10 15]
