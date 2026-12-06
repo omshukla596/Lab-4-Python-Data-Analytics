@@ -1,0 +1,13 @@
+INPUT:
+3
+Delhi 500
+Mumbai 800
+Pune 700
+
+OUTPUT:
+Total Sales: 2000.00
+Highest Sales: Mumbai (800.00)
+
+Charts:
+sales_line.png
+sales_bar.png

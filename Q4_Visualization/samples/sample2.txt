@@ -1,0 +1,14 @@
+INPUT:
+4
+January 2000
+February 3000
+March 1500
+April 3000
+
+OUTPUT:
+Total Sales: 9500.00
+Highest Sales: February (3000.00)
+
+Charts:
+sales_line.png
+sales_bar.png
