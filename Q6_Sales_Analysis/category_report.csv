@@ -1,0 +1,6 @@
+Product,Category,Quantity,UnitPrice,Revenue
+Pen,Stationery,10,5.0,50.0
+Notebook,Stationery,5,20.0,100.0
+Pen,Stationery,20,5.0,100.0
+Bottle,Utility,4,25.0,100.0
+Bag,Utility,2,50.0,100.0

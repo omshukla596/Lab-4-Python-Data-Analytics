@@ -1,0 +1,5 @@
+4
+Laptop Electronics 2 50000
+Mouse Electronics 5 500
+Chair Furniture 3 2000
+Table Furniture 2 4000

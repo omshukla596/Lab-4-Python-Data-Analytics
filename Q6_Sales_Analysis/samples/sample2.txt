@@ -1,0 +1,5 @@
+4
+Phone Electronics 2 10000
+Tablet Electronics 1 20000
+Sofa Furniture 2 15000
+Bed Furniture 1 30000

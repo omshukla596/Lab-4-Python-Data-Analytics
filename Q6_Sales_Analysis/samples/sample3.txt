@@ -1,0 +1,6 @@
+5
+Pen Stationery 10 5
+Notebook Stationery 5 20
+Pen Stationery 20 5
+Bottle Utility 4 25
+Bag Utility 2 50
